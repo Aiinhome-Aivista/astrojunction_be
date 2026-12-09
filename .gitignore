@@ -9,3 +9,4 @@ failed.json
 *.xlsx
 /lib
 *.zip
+upload/blog_translations_cache.json
